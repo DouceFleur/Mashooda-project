@@ -1,0 +1,37 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 28px;
+  border-radius: 12px;
+  border: 0;
+  font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  transition: filter 0.15s, background-color 0.15s;
+}
+
+.btn--gold {
+  background: var(--on-dark-accent);
+  color: var(--ink);
+}
+.btn--gold:hover {
+  filter: brightness(1.06);
+}
+
+.btn--gold-outline {
+  background: transparent;
+  color: var(--on-dark-accent);
+  border: 1.5px solid var(--on-dark-accent);
+}
+.btn--gold-outline:hover {
+  background: rgba(210, 181, 131, 0.12);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--on-dark-accent);
+  outline-offset: 3px;
+}

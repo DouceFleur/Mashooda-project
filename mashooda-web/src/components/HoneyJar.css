@@ -1,0 +1,124 @@
+.jar {
+  position: relative;
+  flex-shrink: 0;
+}
+.jar__art {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 230px;
+  transform-origin: 0 0;
+}
+.jar__art > * {
+  position: absolute;
+}
+
+.jar__ombre {
+  left: 30px;
+  top: 204px;
+  width: 140px;
+  height: 20px;
+}
+.jar__ombre img {
+  position: absolute;
+  /* l'ombre floutée déborde de 10 px de chaque côté (SVG 160 × 40) */
+  left: -10px;
+  top: -10px;
+  width: 160px;
+  height: 40px;
+}
+
+.jar__miel {
+  left: 38px;
+  top: 64px;
+  width: 124px;
+  height: 148px;
+  border-radius: 26px 26px 20px 20px;
+  background: linear-gradient(to right, var(--miel-from), var(--miel-via) 55%, var(--miel-to));
+}
+.jar--clair {
+  --miel-from: #f6c863;
+  --miel-via: #e2a33c;
+  --miel-to: #c8871f;
+}
+.jar--ambre {
+  --miel-from: #efae43;
+  --miel-via: #d9892a;
+  --miel-to: #b06c16;
+}
+.jar--fonce {
+  --miel-from: #d98e2e;
+  --miel-via: #b86c18;
+  --miel-to: #8a4d0c;
+}
+
+.jar__reflet-verre {
+  left: 38px;
+  top: 64px;
+  width: 124px;
+  height: 26px;
+  border-radius: 26px 26px 0 0;
+  background: rgba(255, 255, 255, 0.22);
+}
+.jar__reflet {
+  left: 52px;
+  top: 86px;
+  width: 14px;
+  height: 96px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.3);
+}
+.jar__reflet-droit {
+  left: 142px;
+  top: 104px;
+  width: 6px;
+  height: 60px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.16);
+}
+.jar__col {
+  left: 56px;
+  top: 52px;
+  width: 88px;
+  height: 18px;
+  border-radius: 5px;
+  background: linear-gradient(to right, #1c4e41, #0b261f);
+}
+.jar__couvercle {
+  left: 50px;
+  top: 22px;
+  width: 100px;
+  height: 34px;
+  border-radius: 10px 10px 6px 6px;
+  background: linear-gradient(to right, #1c4e41, #143d33 50%, #0b261f);
+}
+.jar__reflet-couvercle {
+  left: 62px;
+  top: 27px;
+  width: 10px;
+  height: 24px;
+  border-radius: 5px;
+  background: rgba(210, 181, 131, 0.35);
+}
+.jar__etiquette {
+  left: 50px;
+  top: 112px;
+  width: 100px;
+  height: 62px;
+  border-radius: 10px;
+  background: #fbf7f0;
+}
+.jar__filet {
+  left: 70px;
+  top: 160px;
+  width: 60px;
+  height: 1.5px;
+  background: rgba(138, 112, 78, 0.6);
+}
+.jar__embleme {
+  left: 76.36px;
+  top: 122px;
+  width: 47.273px;
+  height: 26px;
+}

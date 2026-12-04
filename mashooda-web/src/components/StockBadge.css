@@ -1,0 +1,14 @@
+.stock-badge {
+  display: inline-flex;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.stock-badge--ok {
+  background: var(--success-soft);
+  color: var(--success);
+}
+.stock-badge--low {
+  background: var(--warning-soft);
+  color: var(--warning);
+}

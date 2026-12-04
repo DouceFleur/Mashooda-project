@@ -1,0 +1,69 @@
+.giftbox {
+  position: relative;
+  flex-shrink: 0;
+}
+.giftbox__art {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 413.913px;
+  height: 280px;
+  transform-origin: 0 0;
+}
+.giftbox__art > * {
+  position: absolute;
+}
+
+.giftbox__ombre {
+  left: 48.7px;
+  top: 243.48px;
+  width: 316.522px;
+  height: 26.783px;
+}
+.giftbox__ombre img {
+  position: absolute;
+  /* SVG 345.739 × 56 : déborde de l'ombre de -4.62 % / -54.55 % */
+  left: -14.61px;
+  top: -14.61px;
+  width: 345.739px;
+  height: 56px;
+}
+
+.giftbox__coffret {
+  left: 36.52px;
+  top: 116.87px;
+  width: 340.87px;
+  height: 143.652px;
+  border-radius: 14.609px;
+  background: linear-gradient(to right, #701a1f, #5b1216 60%, #3b0b0e);
+}
+
+.giftbox__art > .giftbox__pot {
+  position: absolute;
+  top: 53.57px;
+}
+
+.giftbox__ruban {
+  left: 36.52px;
+  top: 165.57px;
+  width: 340.87px;
+  height: 19.478px;
+  background: linear-gradient(to right, #e6d3b1, #d2b583 50%, #a88a5e);
+}
+.giftbox__noeud {
+  left: 189.91px;
+  top: 163.13px;
+  width: 34.087px;
+  height: 24.348px;
+}
+.giftbox__carte {
+  /* centrée dans la boîte englobante Figma 123.864 × 84.86 en (260.19, 182.61) */
+  left: calc(260.19px + (123.864px - 116.87px) / 2);
+  top: calc(182.61px + (84.86px - 73.043px) / 2);
+  width: 116.87px;
+  height: 73.043px;
+  border-radius: 9.739px;
+  background: #fbf7f0;
+  border: 1.217px solid #e6dccd;
+  transform: rotate(6deg);
+}

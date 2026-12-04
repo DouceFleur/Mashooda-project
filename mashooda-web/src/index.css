@@ -1,0 +1,142 @@
+/* Design tokens — repris des variables du fichier Figma Mashooda */
+:root {
+  --brand: #143d33;
+  --brand-soft: #eef4f1;
+  --on-brand: #ffffff;
+  --on-dark-accent: #d2b583;
+  --accent: #7a6243;
+  --accent-soft: #f3e8d4;
+  --heritage: #5b1216;
+  --heritage-soft: #f9efef;
+
+  --ink: #231f20;
+  --ink-muted: #5e5650;
+  --ink-subtle: #7a7067;
+  --line: #e6dccd;
+
+  --surface: #fbf7f0;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f4ede2;
+
+  --success: #1f7a4d;
+  --success-soft: #e6f4ec;
+  --warning: #9a5b00;
+  --warning-soft: #fdf1de;
+
+  --font-text: 'Nunito Sans', system-ui, sans-serif;
+  --font-title: 'Quicksand', system-ui, sans-serif;
+
+  /* Conteneur 1200 px, marges de 120 px à 1440 px */
+  --page-gutter: max(24px, calc((100% - 1200px) / 2));
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 22px;
+  -webkit-font-smoothing: antialiased;
+}
+
+p,
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+/* Styles de texte Figma */
+.t-display {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: -0.5px;
+}
+.t-h1 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.25px;
+}
+.t-h2 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 36px;
+}
+.t-price-sm {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 24px;
+}
+.t-body-lg {
+  font-size: 17px;
+  line-height: 26px;
+}
+.t-body {
+  font-size: 15px;
+  line-height: 22px;
+}
+.t-body-strong {
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 700;
+}
+.t-body-sm {
+  font-size: 13px;
+  line-height: 18px;
+}
+.t-label {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+}
+.t-caption {
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 600;
+}
+.t-overline {
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.container {
+  padding-inline: var(--page-gutter);
+}
+
+.text-link {
+  font-weight: 700;
+  color: var(--accent);
+}
+.text-link:hover {
+  text-decoration: underline;
+}

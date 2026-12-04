@@ -1,0 +1,27 @@
+.logo {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.logo__embleme {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 30.1%; /* 272.7 / 906 */
+}
+.logo__type {
+  position: absolute;
+  left: 34.07%; /* 308.7 / 906 */
+  top: 23.33%; /* 35 / 150 */
+  width: 65.89%; /* 597 / 906 */
+  height: 69.33%; /* 104 / 150 */
+  overflow: hidden;
+}
+.logo__type span {
+  position: absolute;
+}
+.logo__type img {
+  width: 100%;
+  height: 100%;
+}
